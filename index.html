@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101820">
+<title>AS YOU WISH — Open World</title>
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <div class="brand">AS YOU WISH <span>ONLINE WORLD</span></div>
+  <div id="status">Single-player · Loading city…</div>
+  <div id="help">WASD / left stick: move · drag: look · E: enter/exit · Shift: run</div>
+</div>
+<div id="actions">
+  <button id="connect">Connect online</button>
+  <button id="enter">Enter / Exit</button>
+  <button id="run">Run</button>
+  <button id="switch">Male / Female</button>
+</div>
+<div id="stick"><div id="knob"></div></div>
+<div id="lookHint">Drag anywhere on the right to look around</div>
+<div id="toast">Explore the city. Walk up to a highlighted entrance and press E.</div>
+<div id="onlinePanel">
+  <input id="serverUrl" placeholder="Multiplayer server URL (https://…)" />
+  <input id="room" value="city-square" placeholder="Room name" />
+  <button id="join">Join room</button>
+  <button id="offline">Continue offline</button>
+  <small>Online mode needs the separately hosted Node server included in this project.</small>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
